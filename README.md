@@ -9,7 +9,7 @@
 </pre>
 
 <p>
-  <code>&gt; Java Backend Developer_</code> &nbsp;|&nbsp; <code>&gt; Spring Boot &amp; REST Architect_</code> &nbsp;|&nbsp; <code>&gt; AI &amp; IoT Systems Builder_</code>
+  <code>&gt; Java Backend Developer_</code> &nbsp;|&nbsp; <code>&gt; Spring Boot &amp; REST APIs_</code> &nbsp;|&nbsp; <code>&gt; AI &amp; IoT Systems Builder_</code>
 </p>
 
 <p>
@@ -45,13 +45,13 @@
 public class AkashBJ {
 
     private final String name        = "Akash B J";
-    private final String role        = "Java Backend Developer & Systems Builder";
+    private final String role        = "Final-year ECE student | Java backend & applied AI";
     private final String location    = "Madurai, Tamil Nadu, India 🇮🇳";
     private final String education   = "B.E. ECE @ K.L.N. College of Engineering (2023 – May 2027 | CGPA: 8.58)";
     private final String experience  = "Full-Stack Developer Intern @ RGreen Technologies (Jun 2026)";
 
     private final List&lt;String&gt; building = List.of(
-        "Spring Boot REST APIs", "OAuth 2.0 + LLM Pipelines", "Real-Time IoT & MQTT Systems"
+        "Spring Boot REST APIs", "GraphRAG email retrieval", "ESP32 monitoring with MQTT"
     );
 
     private final List&lt;String&gt; milestones = List.of(
@@ -59,7 +59,7 @@ public class AkashBJ {
     );
 
     private final List&lt;String&gt; askMeAbout = List.of(
-        "Java", "Spring Boot", "SQL / MySQL", "Python / Flask", "Gemini API", "ESP32 & MQTT"
+        "Java", "Spring Boot", "Python", "MySQL", "Neo4j", "CrewAI", "ESP32 & MQTT"
     );
 
     @Override
@@ -79,38 +79,39 @@ public class AkashBJ {
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C/C++" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
-<p><b>Backend, APIs &amp; Web</b></p>
+<p><b>Backend &amp; APIs</b></p>
 <p>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Hibernate_JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate JPA" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/REST_APIs-10B981?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Hibernate%2FJPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate/JPA" />
+  <img src="https://img.shields.io/badge/REST_APIs-10B981?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
 </p>
 
-<p><b>Databases, Cloud &amp; Dev Tools</b></p>
+<p><b>Generative AI &amp; Retrieval</b></p>
+<p>
+  <img src="https://img.shields.io/badge/LLM_Integration-395878?style=for-the-badge" alt="LLM Integration" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/CrewAI-D65C49?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
+  <img src="https://img.shields.io/badge/RAG-475569?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/GraphRAG-086B87?style=for-the-badge" alt="GraphRAG" />
+  <img src="https://img.shields.io/badge/Embeddings-654788?style=for-the-badge" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/Vector_Search-22766F?style=for-the-badge" alt="Vector Search" />
+</p>
+
+<p><b>Databases &amp; Tools</b></p>
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/Firebase-F5820D?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-</p>
-
-<p><b>AI, ML &amp; IoT Systems</b></p>
-<p>
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white" alt="MQTT" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
 </p>
 
 </div>
@@ -125,9 +126,9 @@ public class AkashBJ {
       <h4><code>SYS-01</code> &nbsp;<a href="https://github.com/akash-bj/smartmail-GraphRAG">SmartMail — AI-Powered Email Assistant</a></h4>
       <sub><code>Zoho Mail (OAuth 2.0)</code> → <code>Spring Boot / MySQL</code> → <code>Neo4j GraphRAG</code> → <code>CrewAI / FastAPI</code></sub>
       <ul>
-        <li>📬 Authenticates with Zoho Mail via OAuth 2.0 and persists messages in MySQL.</li>
+        <li>📬 Imports Zoho Mail with OAuth 2.0, refreshes access tokens and stores messages in MySQL.</li>
         <li>🧠 Combines vector search and Neo4j graph relationships to find related emails, tasks and meetings.</li>
-        <li>🤖 Uses four CrewAI agents via FastAPI to draft and review replies, with a Java fallback.</li>
+        <li>🤖 Sends retrieved context to four CrewAI agents via FastAPI to draft and review replies. Java can generate a draft if the Python service is unavailable.</li>
       </ul>
       <b>Stack:</b> <code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>MySQL</code> <code>OAuth 2.0</code> <code>Neo4j</code> <code>CrewAI</code> <code>FastAPI</code>
     </td>
@@ -136,8 +137,8 @@ public class AkashBJ {
       <sub><code>ESP32 Sensors</code> → <code>MQTT / HiveMQ</code> → <code>Random Forest ML</code> → <code>Auto Exhaust Fan</code></sub>
       <ul>
         <li>🌾 Trained a Random Forest model on six hours of sensor readings plus synthetic data to predict condensation risk.</li>
-        <li>⚡ Auto-triggers a 12V ventilation fan on ML/gas/delta anomalies with live Flask + Firebase telemetry.</li>
-        <li>📄 Published &amp; presented at <b>INNOVATE 2026 Conference</b>.</li>
+        <li>⚡ Displays sensor readings in Flask, logs them in Firebase and controls a ventilation fan over MQTT when the system detects an anomaly.</li>
+        <li>📄 Published the project paper at the <b>INNOVATE 2026 National Conference</b>.</li>
       </ul>
       <b>Stack:</b> <code>ESP32</code> <code>Python</code> <code>Random Forest</code> <code>MQTT</code> <code>Flask</code> <code>Firebase</code>
     </td>
@@ -145,11 +146,11 @@ public class AkashBJ {
   <tr>
     <td width="50%" valign="top">
       <h4><code>SYS-03</code> &nbsp;<a href="https://github.com/akash-bj/Smart-drowsiness-Detection-and-worker-behviour-monitoring-system">Industrial Drowsiness Detection Wearable</a></h4>
-      <sub><code>ESP32 Wearable</code> → <code>MQTT</code> → <code>Relay &amp; Contactor Cutoff</code> → <code>Live Dashboard</code></sub>
+      <sub><code>ESP32 wearable</code> · <code>Flask / Firebase monitoring</code> · <code>Machine shutdown demo</code></sub>
       <ul>
-        <li>🏭 Field-researched across 15 Thirumangalam SIDCO manufacturing units.</li>
-        <li>🛑 Streams MPU6050, MAX30105 &amp; DS18B20 telemetry to cut motor power on drowsiness detection.</li>
-        <li>📜 <b>Patent Filed:</b> <code>IN202641103368</code> &nbsp;|&nbsp; <b>₹8,500</b> IPC seed funding.</li>
+        <li>🏭 Our team visited 15 manufacturing units in Thirumangalam SIDCO to understand worker safety concerns.</li>
+        <li>🛑 I wrote ESP32 firmware to collect motion, pulse and temperature readings. Our prototype used a buzzer, relay and contactor to demonstrate machine shutdown.</li>
+        <li>📜 Our team secured <b>₹8,500</b> in project funding and filed patent application <code>IN202641103368</code>.</li>
       </ul>
       <b>Stack:</b> <code>ESP32</code> <code>Embedded C</code> <code>MQTT</code> <code>Firebase</code> <code>Flask</code>
     </td>
@@ -157,20 +158,20 @@ public class AkashBJ {
       <h4><code>SYS-04</code> &nbsp;<a href="https://github.com/akash-bj/poultry">Poultry Disease Detection Web App</a></h4>
       <sub><code>Image Upload</code> → <code>TensorFlow / Keras CNN</code> → <code>Flask Inference UI</code></sub>
       <ul>
-        <li>🔬 Classifies poultry diseases directly from uploaded farm images using a trained deep-learning pipeline.</li>
-        <li>🌐 Serves fast real-time predictions through a clean Flask web interface.</li>
+        <li>🔬 Uses a TensorFlow/Keras model to classify uploaded images as healthy, coccidiosis or salmonella.</li>
+        <li>🌐 The Flask app shows classification results and provides views for prediction history and sensor readings.</li>
       </ul>
       <b>Stack:</b> <code>Python</code> <code>Flask</code> <code>TensorFlow</code> <code>Keras</code> <code>Computer Vision</code>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4><code>SYS-05</code> &nbsp;<a href="https://github.com/akash-bj/food-dispencer">Smart Automated Food Dispenser Platform</a></h4>
-      <sub><code>Web Control Dashboard</code> → <code>Python / Flask Backend</code> → <code>Automated IoT Dispenser</code></sub>
+      <h4><code>SYS-05</code> &nbsp;<a href="https://github.com/akash-bj/food-dispencer">Food Dispenser — Ordering Dashboard</a></h4>
+      <sub><code>Web ordering</code> → <code>Flask API</code> → <code>Firestore</code></sub>
       <ul>
-        <li>🍽️ Built a responsive web platform (Python/Flask + HTML/CSS/JS) to schedule and trigger automated food dispensing remotely.</li>
+        <li>🍽️ Built a Flask app for registration, food orders and order history, with Razorpay order creation and Firestore storage.</li>
       </ul>
-      <b>Stack:</b> <code>Python</code> <code>Flask</code> <code>IoT</code> <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
+      <b>Stack:</b> <code>Python</code> <code>Flask</code> <code>Firestore</code> <code>Razorpay</code> <code>JavaScript</code>
     </td>
   </tr>
 </table>
