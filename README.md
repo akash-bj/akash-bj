@@ -187,7 +187,7 @@ public class AkashBJ {
 │  👨‍💻  Full-Stack Developer Intern  ·  Madurai, Tamil Nadu                │
 │  📅  June 2026                                                          │
 │                                                                         │
-│  ✅  BBuilt a PHP and MySQL admin panel for MediaJungle staff to        │
+│  ✅  Built a PHP and MySQL admin panel for MediaJungle staff to         │
 │      publish and manage blog posts without editing site code.           │
 │  ✅  Eliminated manual developer bottlenecks, enabling independent,     │
 │      real-time blog publishing and content updates.                     │
